@@ -157,7 +157,10 @@ export default function Hero({ onOpenContact, onOpenResume }) {
                     src={profileImg}
                     alt="Gethies B Profile"
                     onError={(e) => {
-                      e.currentTarget.src = './profile.jpg';
+                      if (!e.currentTarget.dataset.fallback) {
+                        e.currentTarget.dataset.fallback = 'true';
+                        e.currentTarget.src = './profile.jpg';
+                      }
                     }}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   />
