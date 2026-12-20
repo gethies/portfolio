@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Cpu, FileText, Check, Layers } from 'lucide-react';
+import { Cpu, FileText, Check, Layers, Radar } from 'lucide-react';
 
 export default function Projects() {
   const projects = [
@@ -40,6 +40,28 @@ export default function Projects() {
       icon: FileText,
       gradient: 'from-indigo-500 to-purple-600',
     },
+    {
+      id: 'coastguard-ai',
+      number: '03',
+      title: 'CoastGuard AI – Intelligent Coastal Surveillance & Marine Safety System',
+      tagline: 'AI-Powered Maritime Monitoring | Environmental Protection | Emergency Response',
+      description:
+        'CoastGuard AI is an intelligent coastal surveillance platform designed to improve maritime safety and protect marine ecosystems using artificial intelligence, computer vision, and real-time monitoring. The system detects suspicious vessel activities, identifies marine pollution, monitors cyclone movements, and provides emergency alerts with intelligent navigation assistance.',
+      tech: ['Python', 'AI/ML', 'Computer Vision', 'React.js', 'FastAPI', 'OpenCV', 'Real-Time Data Processing'],
+      category: 'AI, Vision & Maritime Safety',
+      highlights: [
+        { label: 'AI Vessel Detection', detail: 'Identifies and monitors boats and vessels through camera feeds.' },
+        { label: 'Marine Pollution Detection', detail: 'Detects oil spills and floating plastic waste using computer vision.' },
+        { label: 'Cyclone Intelligence', detail: 'Tracks cyclone movements with radar visualization and weather alerts.' },
+        { label: 'Smart Emergency Response', detail: 'Generates emergency alerts and AI-powered voice guidance.' },
+        { label: 'Intelligent Navigation', detail: 'Provides alternative routes during dangerous coastal conditions.' },
+        { label: 'Harbour Monitoring', detail: 'Monitors vessel movement and harbour arrival status.' },
+        { label: 'Onboard Camera Integration', detail: 'Supports vessel interior camera monitoring for enhanced safety.' },
+      ],
+      icon: Radar,
+      gradient: 'from-emerald-500 to-cyan-500',
+      featuredWide: true,
+    },
   ];
 
   return (
@@ -71,7 +93,7 @@ export default function Projects() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
-                className="glass-card p-8 rounded-3xl border border-white/10 group hover:border-cyan-500/40 flex flex-col justify-between relative overflow-hidden text-left"
+                className={`glass-card p-8 rounded-3xl border border-white/10 group hover:border-cyan-500/40 flex flex-col justify-between relative overflow-hidden text-left ${project.featuredWide ? 'lg:col-span-2' : ''}`}
               >
                 {/* Background Glow */}
                 <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-br ${project.gradient} opacity-10 rounded-full blur-3xl pointer-events-none group-hover:opacity-25 transition-opacity`} />
@@ -108,11 +130,17 @@ export default function Projects() {
                   </p>
 
                   {/* Highlights Bullet List */}
-                  <div className="space-y-2.5 mb-6">
+                  <div className={`mb-6 ${project.featuredWide ? 'grid grid-cols-1 md:grid-cols-2 gap-3' : 'space-y-2.5'}`}>
                     {project.highlights.map((item, idx) => (
-                      <div key={idx} className="flex items-center gap-2.5 text-xs text-slate-300">
-                        <Check className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
-                        <span>{item}</span>
+                      <div key={idx} className="flex items-start gap-2.5 text-xs text-slate-300">
+                        <Check className="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5" />
+                        {typeof item === 'string' ? (
+                          <span>{item}</span>
+                        ) : (
+                          <span>
+                            <strong className="text-white font-semibold">{item.label}:</strong> {item.detail}
+                          </span>
+                        )}
                       </div>
                     ))}
                   </div>

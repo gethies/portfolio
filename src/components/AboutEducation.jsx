@@ -37,13 +37,19 @@ export default function AboutEducation() {
                 <Sparkles className="w-6 h-6" />
               </div>
               <h3 className="text-2xl font-bold text-white mb-4">Who I Am</h3>
-              <p className="text-slate-300 text-base leading-relaxed mb-6">
-                I'm <strong className="text-white">Gethies B</strong>, a third-year Computer Science & Engineering student at{' '}
-                <span className="text-cyan-300 font-semibold">Velammal Institute of Technology</span>, affiliated with Anna University. 
-                I hold a passionate drive for modern web development, intelligent software systems, and artificial intelligence applications.
+              <p className="text-slate-300 text-base leading-relaxed mb-4">
+                I'm <strong className="text-white">Gethies</strong>, currently pursuing my pre-final year in Computer Science and Engineering at{' '}
+                <span className="text-cyan-300 font-semibold">Velammal Institute of Technology</span>.
               </p>
-              <p className="text-slate-300 text-base leading-relaxed mb-6">
-                My goal is to solve real-world problems through clean code, user-centric interfaces, and machine learning models like YOLO and Computer Vision.
+              <p className="text-slate-300 text-base leading-relaxed mb-4">
+                I enjoy exploring how technology works and turning ideas into something useful. My interests lie in web development, artificial intelligence, and building software that goes beyond ordinary applications.
+              </p>
+              <p className="text-slate-300 text-base leading-relaxed mb-4">
+                I believe the best way to learn is by building, experimenting, making mistakes, and finding better ways to solve problems. That's what drives me to keep learning and working on projects that challenge my technical skills.
+              </p>
+              <p className="text-sm text-cyan-300 font-medium bg-cyan-500/10 border border-cyan-500/20 rounded-xl px-4 py-3 mb-6">
+                <span className="text-slate-300 font-normal">Currently exploring:</span>{' '}
+                Full-Stack Development, AI/ML, Computer Vision and Software Engineering
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
