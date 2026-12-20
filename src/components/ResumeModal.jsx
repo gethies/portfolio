@@ -138,16 +138,17 @@ export default function ResumeModal({ isOpen, onClose }) {
 
               <div>
                 <h4 className="text-xs font-bold uppercase text-cyan-400 tracking-wider mb-2 flex items-center gap-1.5">
-                  <Award className="w-4 h-4" /> Verified Credentials (7)
+                  <Award className="w-4 h-4" /> Credentials &amp; Workshops (8)
                 </h4>
                 <ul className="text-xs text-slate-300 space-y-1 list-disc list-inside">
-                  <li>Full Stack Web Development (IndiWebPros)</li>
-                  <li>Cyber Security (Thiranex)</li>
-                  <li>Cloud Computing (NPTEL)</li>
-                  <li>Python Fundamentals (Infosys Springboard)</li>
-                  <li>Software Engineering & Agile (Infosys)</li>
-                  <li>React & Node.js Architecture (Workshop)</li>
-                  <li>AI & Computer Vision Masterclass (Symposium)</li>
+                  <li>Full Stack Development Internship (IndiWebPros)</li>
+                  <li>Cyber Security Internship (Thiranex)</li>
+                  <li>Cloud Computing (NPTEL / IIT Kharagpur)</li>
+                  <li>Programming Fundamentals Using Python (Infosys Springboard)</li>
+                  <li>Software Engineering &amp; Agile (Infosys Springboard)</li>
+                  <li>AI Fundamentals (IBM SkillsBuild)</li>
+                  <li>React &amp; Node.js Hands-on Architecture (Workshop)</li>
+                  <li>AI &amp; Computer Vision Masterclass (Symposium)</li>
                 </ul>
               </div>
             </div>
