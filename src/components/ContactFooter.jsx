@@ -7,7 +7,7 @@ export default function ContactFooter() {
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('gathies006x@gmail.com');
+    navigator.clipboard.writeText('gethies006x@gmail.com');
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2500);
   };
@@ -68,10 +68,10 @@ export default function ContactFooter() {
               <div>
                 <span className="text-xs text-slate-400 block font-medium">Email Address</span>
                 <a
-                  href="mailto:gathies006x@gmail.com"
+                  href="mailto:gethies006x@gmail.com"
                   className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors truncate block"
                 >
-                  gathies006x@gmail.com
+                  gethies006x@gmail.com
                 </a>
               </div>
             </div>

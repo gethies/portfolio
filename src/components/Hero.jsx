@@ -130,7 +130,7 @@ export default function Hero({ onOpenContact, onOpenResume }) {
                 <LinkedinIcon className="w-5 h-5" />
               </a>
               <a
-                href="mailto:gathies006x@gmail.com"
+                href="mailto:gethies006x@gmail.com"
                 className="p-2.5 rounded-lg bg-slate-900/80 border border-white/10 text-slate-300 hover:text-cyan-400 hover:border-cyan-400/50 hover:scale-110 transition-all"
                 title="Email Gethies B"
               >
