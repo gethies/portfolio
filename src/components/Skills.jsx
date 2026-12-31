@@ -8,26 +8,26 @@ export default function Skills() {
 
   const skillsData = [
     // Programming Languages
-    { name: 'Python', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-blue-500 to-cyan-400', exp: '85%' },
-    { name: 'JavaScript', category: 'Languages', level: 'Intermediate', icon: Code, color: 'from-yellow-400 to-amber-500', exp: '80%' },
-    { name: 'Java', category: 'Languages', level: 'Learning', icon: Code, color: 'from-red-500 to-orange-400', exp: '50%' },
-    { name: 'HTML5', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-orange-500 to-red-500', exp: '90%' },
-    { name: 'CSS3', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-blue-400 to-indigo-500', exp: '85%' },
+    { name: 'Python', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-blue-500 to-cyan-400' },
+    { name: 'JavaScript', category: 'Languages', level: 'Intermediate', icon: Code, color: 'from-yellow-400 to-amber-500' },
+    { name: 'Java', category: 'Languages', level: 'Learning', icon: Code, color: 'from-red-500 to-orange-400' },
+    { name: 'HTML5', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-orange-500 to-red-500' },
+    { name: 'CSS3', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-blue-400 to-indigo-500' },
     
     // Web Tech
-    { name: 'React', category: 'Web Tech', level: 'Intermediate', icon: Globe, color: 'from-cyan-400 to-blue-500', exp: '80%' },
-    { name: 'Vite', category: 'Web Tech', level: 'Intermediate', icon: Globe, color: 'from-purple-500 to-indigo-500', exp: '85%' },
-    { name: 'Tailwind CSS', category: 'Web Tech', level: 'Intermediate', icon: Globe, color: 'from-teal-400 to-cyan-500', exp: '85%' },
+    { name: 'React', category: 'Web Tech', level: 'Intermediate', icon: Globe, color: 'from-cyan-400 to-blue-500' },
+    { name: 'Vite', category: 'Web Tech', level: 'Intermediate', icon: Globe, color: 'from-purple-500 to-indigo-500' },
+    { name: 'Tailwind CSS', category: 'Web Tech', level: 'Intermediate', icon: Globe, color: 'from-teal-400 to-cyan-500' },
     
     // Tools & Platform
-    { name: 'GitHub', category: 'Tools', level: 'Proficient', icon: Wrench, color: 'from-slate-400 to-slate-200', exp: '85%' },
-    { name: 'VS Code', category: 'Tools', level: 'Proficient', icon: Wrench, color: 'from-sky-500 to-blue-600', exp: '90%' },
+    { name: 'GitHub', category: 'Tools', level: 'Proficient', icon: Wrench, color: 'from-slate-400 to-slate-200' },
+    { name: 'VS Code', category: 'Tools', level: 'Proficient', icon: Wrench, color: 'from-sky-500 to-blue-600' },
 
     // Soft Skills
-    { name: 'Problem Solving', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-pink-500 to-rose-500', exp: '90%' },
-    { name: 'Team Collaboration', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-violet-500 to-purple-500', exp: '90%' },
-    { name: 'Adaptability', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-cyan-400 to-teal-400', exp: '85%' },
-    { name: 'Attention to Detail', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-amber-400 to-emerald-400', exp: '90%' },
+    { name: 'Problem Solving', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-pink-500 to-rose-500' },
+    { name: 'Team Collaboration', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-violet-500 to-purple-500' },
+    { name: 'Adaptability', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-cyan-400 to-teal-400' },
+    { name: 'Attention to Detail', category: 'Soft Skills', level: 'Core', icon: Users, color: 'from-amber-400 to-emerald-400' },
   ];
 
   const categories = ['Languages', 'Web Tech', 'Tools', 'Soft Skills'];
@@ -103,7 +103,7 @@ export default function Skills() {
                   key={skill.name}
                   className="glass-card p-5 rounded-2xl border border-white/10 group hover:border-cyan-500/40 relative overflow-hidden text-left"
                 >
-                  <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                       <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${skill.color} p-0.5 shadow-md`}>
                         <div className="w-full h-full bg-[#0d121f] rounded-[10px] flex items-center justify-center">
@@ -117,23 +117,9 @@ export default function Skills() {
                         <span className="text-[11px] text-slate-400 font-medium">{skill.category}</span>
                       </div>
                     </div>
-                    <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[10px] font-bold text-cyan-300 uppercase">
+                    <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[10px] font-bold text-cyan-300 uppercase shrink-0">
                       {skill.level}
                     </span>
-                  </div>
-
-                  {/* Level meter */}
-                  <div className="space-y-1.5">
-                    <div className="flex justify-between text-xs text-slate-400 font-medium">
-                      <span>Proficiency</span>
-                      <span className="text-cyan-400 font-mono font-bold">{skill.exp}</span>
-                    </div>
-                    <div className="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
-                      <div
-                        className={`bg-gradient-to-r ${skill.color} h-1.5 rounded-full transition-all duration-1000`}
-                        style={{ width: skill.exp }}
-                      />
-                    </div>
                   </div>
                 </motion.div>
               );
