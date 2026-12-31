@@ -73,7 +73,7 @@ export default function ResumeModal({ isOpen, onClose }) {
               </h4>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Motivated Computer Science student specializing in web engineering, full-stack JavaScript architectures, and computer vision AI models. 
-                Proven hands-on experience through Full-Stack Development (IndiWebPros) and Cyber Security (Thiranex) internships. Certified in 7+ technical domains seeking impactful software engineering roles.
+                Proven hands-on experience through Full-Stack Development (IndiWebPros) and Cyber Security (Thiranex) internships. Backed by 6 authentic certificates and 2 workshop credentials, seeking impactful software engineering roles.
               </p>
             </div>
 
@@ -119,6 +119,12 @@ export default function ResumeModal({ isOpen, onClose }) {
                   <h5 className="font-bold text-white">02. AI Resume Analyzer</h5>
                   <p className="text-slate-300 mt-1">
                     HTML, CSS, JavaScript · Web ATS resume scanning application delivering candidate score evaluation and feedback.
+                  </p>
+                </div>
+                <div>
+                  <h5 className="font-bold text-white">03. CoastGuard AI – Intelligent Coastal Surveillance &amp; Marine Safety System</h5>
+                  <p className="text-slate-300 mt-1">
+                    Python, AI/ML, Computer Vision, React.js, FastAPI, OpenCV · Maritime monitoring platform for vessel detection, marine pollution tracking, cyclone visualization, and emergency response.
                   </p>
                 </div>
               </div>

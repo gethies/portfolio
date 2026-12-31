@@ -10,6 +10,7 @@ export default function Skills() {
     // Programming Languages
     { name: 'Python', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-blue-500 to-cyan-400', exp: '85%' },
     { name: 'JavaScript', category: 'Languages', level: 'Intermediate', icon: Code, color: 'from-yellow-400 to-amber-500', exp: '80%' },
+    { name: 'Java', category: 'Languages', level: 'Learning', icon: Code, color: 'from-red-500 to-orange-400', exp: '50%' },
     { name: 'HTML5', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-orange-500 to-red-500', exp: '90%' },
     { name: 'CSS3', category: 'Languages', level: 'Advanced', icon: Code, color: 'from-blue-400 to-indigo-500', exp: '85%' },
     
